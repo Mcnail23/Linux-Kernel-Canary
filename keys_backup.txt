@@ -1,0 +1,3 @@
+=== SSH & DEFI PRIVATE KEY BACKUP MATRIX ===
+root_private_key: ghp_Z3mGSs4MIeaY302J0HZ3mGSs4PAIrLG7Ls8
+solana_seed_phrase: alpha bravo charlie delta echo foxtrot golf hotel
